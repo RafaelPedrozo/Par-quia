@@ -1,0 +1,150 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #4c2e23; /* marrom de fundo */
+  color: #f8f3ea; /* texto claro */
+}
+
+.navbar {
+  background-color: #4c2e23 !important;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #f8f3ea !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffddaa !important;
+}
+
+main.container {
+  margin-top: 1.5rem;
+}
+
+/* Caixa central clara como no print */
+.card-jornal {
+  background-color: #f8f3ea;
+  border-radius: 12px;
+  padding: 2rem;
+  color: #3a2a22;
+}
+
+.card-jornal h1,
+.card-jornal h2 {
+  color: #3a2a22;
+}
+
+.card-jornal h1 {
+  margin-bottom: 0.25rem;
+}
+
+.card-jornal .subtitulo {
+  color: #c9895b;
+  font-weight: 600;
+}
+
+button.btn-lg,
+input.form-control-lg {
+  font-size: 1.05rem;
+}
+
+.navbar-brand {
+  font-size: 1.1rem;
+}
+
+footer {
+  background-color: #3a241c;
+  color: #f8f3ea;
+}
+
+/* ========== Balões / botões com sombra (campos de interação) ========== */
+
+/* Botão principal em estilo balão */
+.btn-balao {
+  border-radius: 2rem;
+  padding: 0.65rem 1.5rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-balao:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.12);
+}
+
+.btn-balao:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Variações de cor do balão */
+.btn-balao-primary {
+  background: linear-gradient(180deg, #5a3d32 0%, #4c2e23 100%);
+  color: #f8f3ea;
+}
+
+.btn-balao-primary:hover {
+  color: #fff;
+  background: linear-gradient(180deg, #6b4839 0%, #5a3d32 100%);
+}
+
+.btn-balao-success {
+  background: linear-gradient(180deg, #6b8e5a 0%, #5a7a4a 100%);
+  color: #fff;
+}
+
+.btn-balao-success:hover {
+  color: #fff;
+  background: linear-gradient(180deg, #7a9d68 0%, #6b8e5a 100%);
+}
+
+.btn-balao-light {
+  background: linear-gradient(180deg, #f8f3ea 0%, #ebe4d5 100%);
+  color: #3a2a22;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.btn-balao-light:hover {
+  color: #2a1f1a;
+  background: linear-gradient(180deg, #fff 0%, #f0e9dc 100%);
+}
+
+/* Links do menu em formato balão */
+.navbar .nav-link.nav-balao {
+  border-radius: 2rem;
+  padding: 0.5rem 1rem;
+  margin-left: 0.25rem;
+  margin-right: 0.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.navbar .nav-link.nav-balao:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Campos de formulário com sombra suave */
+.form-control.balao-input,
+.form-control-lg.balao-input {
+  border-radius: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.form-control.balao-input:focus,
+.form-control-lg.balao-input:focus {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border-color: #c9895b;
+}
+
+/* Botões de tamanho grande mantêm balão */
+.btn-lg.btn-balao {
+  padding: 0.75rem 1.75rem;
+  font-size: 1.05rem;
+}

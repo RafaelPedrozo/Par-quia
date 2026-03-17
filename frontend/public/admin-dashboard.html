@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Painel administrativo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body class="bg-light text-dark">
+  <main class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h1 class="h3 fw-bold">Painel administrativo</h1>
+      <button class="btn btn-lg btn-balao btn-balao-primary" onclick="logout()">Sair</button>
+    </div>
+
+    <section class="mb-4">
+      <h2 class="h4 fw-bold">Resumo de inscrições por evento</h2>
+      <button class="btn btn-sm btn-balao btn-balao-light mb-2" id="btnExportCsv">Exportar CSV</button>
+      <div class="table-responsive">
+        <table class="table table-striped table-bordered align-middle">
+          <thead class="table-dark">
+            <tr>
+              <th>Evento</th>
+              <th>Vagas totais</th>
+              <th>Vagas disponíveis</th>
+              <th>Inscritos</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyResumo"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="h4 fw-bold">Participantes do evento selecionado</h2>
+      <div id="listaParticipantes"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/auth.js"></script>
+  <script src="/assets/js/admin.js"></script>
+</body>
+</html>
+
